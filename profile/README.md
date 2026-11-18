@@ -14,6 +14,17 @@
 | 시연 | <a href="https://mspace.java21.net">https://mspace.java21.net</a> | `main` 머지 |
 | 개발 | <a href="https://dev-mspace.java21.net">https://dev-mspace.java21.net</a> | `develop` 머지 시 자동 |
 
+## 🎤 발표 자료 (2026 IT Festival)
+
+조선대학교 2026 IT Festival · SW중심대학 캡스톤디자인 경진대회 발표에 쓴 자료예요.
+
+| 자료 | 내용 | 받기 |
+|---|---|---|
+| 📊 발표 슬라이드 (33장, PPTX 17MB) | 방치된 M-space(9월 사용률 7.5%) → 열쇠·명부 문제 → 실시간 예약·QR 입실 → 비서 오디 → 두고 간 물건 AI 판단 → 사람 없는 관제 → 시스템 구조 → 젯슨 정확도 89.4% → 기대효과, 부록(예상 질문 17장) | <a href="https://github.com/AI-go-do/.github/releases/download/presentation-2026-11/odi-presentation.pptx">odi-presentation.pptx</a> |
+| 🎬 발표 영상 (6분 44초, 720p MP4 16MB) | 발표 슬라이드를 넘기며 설명하는 영상 | <a href="https://github.com/AI-go-do/.github/releases/download/presentation-2026-11/odi-presentation.mp4">odi-presentation.mp4</a> |
+
+<sub>두 파일은 <a href="https://github.com/AI-go-do/.github/releases/tag/presentation-2026-11">릴리스 presentation-2026-11</a>에 있어요.</sub>
+
 ## 📋 API 명세서
 
 - <a href="https://github.com/AI-go-do/docs/blob/main/api/README.md">API 명세</a> : core·비서 API 주소, 요청·응답 예시, 오류 코드
