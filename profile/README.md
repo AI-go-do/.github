@@ -15,7 +15,7 @@
 | 시연 | <a href="https://mspace.java21.net">https://mspace.java21.net</a> | `main` 머지 |
 | 개발 | <a href="https://dev-mspace.java21.net">https://dev-mspace.java21.net</a> | `develop` 머지 시 자동 |
 
-## 🎤 발표 자료 (2026 IT Festival · 🥉 동상)
+## 🎤 발표 자료
 
 조선대학교 2026 IT Festival · SW중심대학 캡스톤디자인 경진대회 발표에 쓴 자료예요. 이 발표로 **동상**을 받았어요.
 
