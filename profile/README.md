@@ -1,10 +1,10 @@
 <div align="center">
-  <img width="160" height="160" alt="오디" src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/odi-logo.png" />
+  <img width="160" height="160" alt="오디" src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/odi-logo.png" />
   <h1>오디 · M-space</h1>
   <p><strong>말 한마디로 빈 방을 잡고, 예약만으로 문이 열리는 무인 스터디룸 서비스입니다.</strong></p>
   <p>조선대학교 IT융합대학 M-space(회의·스터디 방 5개)를 교학팀 없이 운영해요.<br/>
   AI 비서 <b>오디</b>가 시간표를 보고 빈 방을 찾아 주고, 문 앞 QR 카메라와 방 센서·카메라가 나머지를 챙겨요.</p>
-  <p>📅 <b>개발 기간</b> : 2026.10.29 ~ 2026.11.19 &nbsp;·&nbsp; 🏆 <b>2026 IT 페스티벌 출품</b></p>
+  <p>📅 <b>개발 기간</b> : 2026.10.29 ~ 2026.11.19 &nbsp;·&nbsp; 🏆 <b>2026 IT 페스티벌 출품 · 🥉 동상 수상</b></p>
 </div>
 
 ## 📖 도메인
@@ -14,9 +14,9 @@
 | 시연 | <a href="https://mspace.java21.net">https://mspace.java21.net</a> | `main` 머지 |
 | 개발 | <a href="https://dev-mspace.java21.net">https://dev-mspace.java21.net</a> | `develop` 머지 시 자동 |
 
-## 🎤 발표 자료 (2026 IT Festival)
+## 🎤 발표 자료 (2026 IT Festival · 🥉 동상)
 
-조선대학교 2026 IT Festival · SW중심대학 캡스톤디자인 경진대회 발표에 쓴 자료예요.
+조선대학교 2026 IT Festival · SW중심대학 캡스톤디자인 경진대회 발표에 쓴 자료예요. 이 발표로 **동상**을 받았어요.
 
 | 자료 | 내용 | 받기 |
 |---|---|---|
@@ -25,11 +25,13 @@
 
 <sub>두 파일은 <a href="https://github.com/AI-go-do/.github/releases/tag/presentation-2026-11">릴리스 presentation-2026-11</a>에 있어요.</sub>
 
-## 📋 API 명세서
+## 📋 문서
 
 - <a href="https://github.com/AI-go-do/docs/blob/main/api/README.md">API 명세</a> : core·비서 API 주소, 요청·응답 예시, 오류 코드
-- <a href="https://github.com/AI-go-do/docs/blob/main/requirements/requirements.md">요구사항 명세</a> : 기능 ID(FR-…)와 수용 기준
+- <a href="https://github.com/AI-go-do/docs/blob/main/requirements/requirements.md">요구사항 명세</a> (v0.4.41) : 기능 ID(FR-…)와 수용 기준
+- <a href="https://github.com/AI-go-do/docs/tree/spec-kit/as-built/specs">스펙 (Spec Kit)</a> : 헌법, 서비스별 spec·plan, ERD·정규화 검증, 최신 아키텍처
 - <a href="https://github.com/AI-go-do/mspace-assistant/blob/develop/docs/도구-명세.md">MCP 도구 명세</a> : 오디가 부르는 도구 12개의 입력·출력
+- 발표: <a href="https://github.com/AI-go-do/docs/blob/main/presentation/2026-11-13-발표대본.md">발표 대본</a> · <a href="https://github.com/AI-go-do/docs/blob/main/presentation/2026-11-13-과제설명서-초안.md">과제설명서</a> · <a href="https://github.com/AI-go-do/docs/blob/main/presentation/2026-11-13-QA-예상질문.md">예상 질문</a>
 
 ## 👥 팀원
 
@@ -38,28 +40,28 @@
     <tr>
       <td align="center">
         <a href="https://github.com/rnrn428">
-          <img src="https://github.com/rnrn428.png" width="100" height="100" alt="rnrn428"/>
+          <img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/team/team-jaeung.jpg" width="100" height="100" alt="재웅"/>
           <br /><b>재웅</b>
         </a>
-        <br /><sub><b>인프라·CI/CD, 웹 화면, 게이트웨이, 스크럼</b></sub>
+        <br /><sub><b>인프라·CI/CD, 웹 화면, 게이트웨이, 방 공기(climate), 스크럼</b></sub>
       </td>
       <td align="center">
         <a href="https://github.com/yeong0128">
-          <img src="https://github.com/yeong0128.png" width="100" height="100" alt="yeong0128"/>
+          <img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/team/team-jiyoung.jpg" width="100" height="100" alt="지영"/>
           <br /><b>지영</b>
         </a>
         <br /><sub><b>예약 코어, 동시 예약, 신고·경고</b></sub>
       </td>
       <td align="center">
         <a href="https://github.com/happyzerojun">
-          <img src="https://github.com/happyzerojun.png" width="100" height="100" alt="happyzerojun"/>
+          <img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/team/team-youngjun.jpg" width="100" height="100" alt="영준"/>
           <br /><b>영준</b>
         </a>
         <br /><sub><b>AI 비서 오디, MCP 서버</b></sub>
       </td>
       <td align="center">
         <a href="https://github.com/suyeon040610">
-          <img src="https://github.com/suyeon040610.png" width="100" height="100" alt="suyeon040610"/>
+          <img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/team/team-suyeon.jpg" width="100" height="100" alt="수연"/>
           <br /><b>수연</b>
         </a>
         <br /><sub><b>QR 입실, 센서, Jetson·방 카메라</b></sub>
@@ -74,13 +76,14 @@
 
 | 구분 | 기술 스택 (Tech Stack) |
 | :--- | :--- |
-| **Frontend** | ![React](https://img.shields.io/badge/React_19-61DAFB?style=flat&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white) ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat&logo=pwa&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=reactrouter&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React_19-61DAFB?style=flat&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white) ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat&logo=pwa&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=reactrouter&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white) ![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat&logo=testinglibrary&logoColor=white) |
 | **Backend** | ![Java](https://img.shields.io/badge/Java_21-007396?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat&logo=springboot&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat&logo=spring&logoColor=white) ![Spring Cloud Gateway](https://img.shields.io/badge/Spring_Cloud_Gateway-6DB33F?style=flat&logo=spring&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white) <br> ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat&logo=junit5&logoColor=white) ![Testcontainers](https://img.shields.io/badge/Testcontainers-2496ED?style=flat&logo=docker&logoColor=white) ![WireMock](https://img.shields.io/badge/WireMock-1D1D1D?style=flat) |
-| **AI** | ![Spring AI MCP](https://img.shields.io/badge/Spring_AI_MCP-6DB33F?style=flat&logo=spring&logoColor=white) ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLOv8_ONNX-005CED?style=flat&logo=onnx&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white) |
+| **AI** | ![Spring AI MCP](https://img.shields.io/badge/Spring_AI_MCP-6DB33F?style=flat&logo=spring&logoColor=white) ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLOv8_ONNX-005CED?style=flat&logo=onnx&logoColor=white) ![GRU](https://img.shields.io/badge/GRU_예측_ONNX-005CED?style=flat&logo=onnx&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white) |
 | **Database** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_16-4169E1?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis_7-DC382D?style=flat&logo=redis&logoColor=white) ![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat&logo=flyway&logoColor=white) |
 | **IoT** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![NVIDIA Jetson](https://img.shields.io/badge/Jetson_Orin_Nano_Super-76B900?style=flat&logo=nvidia&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino_Uno-00878F?style=flat&logo=arduino&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white) ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white) |
-| **Infrastructure** | ![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![GHCR](https://img.shields.io/badge/GHCR-181717?style=flat&logo=github&logoColor=white) <br> ![SonarQube](https://img.shields.io/badge/SonarQube-126ED3?style=flat&logo=sonarqubeserver&logoColor=white) ![JaCoCo](https://img.shields.io/badge/JaCoCo-C21325?style=flat) ![CodeRabbit](https://img.shields.io/badge/CodeRabbit-FF570A?style=flat&logo=coderabbit&logoColor=white) |
+| **Infrastructure** | ![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![GHCR](https://img.shields.io/badge/GHCR-181717?style=flat&logo=github&logoColor=white) <br> ![SonarQube](https://img.shields.io/badge/SonarQube-126ED3?style=flat&logo=sonarqubeserver&logoColor=white) ![JaCoCo](https://img.shields.io/badge/JaCoCo-C21325?style=flat) ![CodeRabbit](https://img.shields.io/badge/CodeRabbit-FF570A?style=flat&logo=coderabbit&logoColor=white) ![Bats](https://img.shields.io/badge/Bats_·_kcov-4EAA25?style=flat&logo=gnubash&logoColor=white) |
 | **Collaboration** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![GitHub Discussions](https://img.shields.io/badge/GitHub_Discussions-181717?style=flat&logo=github&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white) |
+
 
 ---
 
@@ -98,10 +101,10 @@
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/screens/odi-confirm.png" width="230" alt="오디 확인 카드"/><br/><sub>시간표를 보고 15:30부터 찾음</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/screens/odi-booked.png" width="230" alt="오디 예약 완료"/><br/><sub>[확인] 한 번으로 예약</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/screens/home.png" width="230" alt="홈"/><br/><sub>홈: 오디가 먼저 챙긴 것</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/screens/timetable.png" width="230" alt="내 시간표"/><br/><sub>내 시간표 (캡처로 불러오기)</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/screens/odi-confirm.png" width="230" alt="오디 확인 카드"/><br/><sub>시간표를 보고 15:30부터 찾음</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/screens/odi-booked.png" width="230" alt="오디 예약 완료"/><br/><sub>[확인] 한 번으로 예약</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/screens/home.png" width="230" alt="홈"/><br/><sub>홈: 오디가 먼저 챙긴 것</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/screens/timetable.png" width="230" alt="내 시간표"/><br/><sub>내 시간표 (캡처로 불러오기)</sub></td>
   </tr>
 </table>
 
@@ -112,10 +115,10 @@
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/screens/room-map.png" width="230" alt="배치도"/><br/><sub>배치도: 방별 지금 상태</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/screens/reserve.png" width="230" alt="예약"/><br/><sub>7일 · 30분 칸 고르기</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/screens/start-now.png" width="230" alt="빈 방 바로 쓰기"/><br/><sub>빈 방 바로 쓰기</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/screens/rules.png" width="230" alt="이용 규칙"/><br/><sub>이용 규칙을 그림으로</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/screens/room-map.png" width="230" alt="배치도"/><br/><sub>배치도: 방별 지금 상태</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/screens/reserve.png" width="230" alt="예약"/><br/><sub>7일 · 30분 칸 고르기</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/screens/start-now.png" width="230" alt="빈 방 바로 쓰기"/><br/><sub>빈 방 바로 쓰기</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/screens/rules.png" width="230" alt="이용 규칙"/><br/><sub>이용 규칙을 그림으로</sub></td>
   </tr>
 </table>
 
@@ -127,9 +130,9 @@
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/screens/entry-qr.png" width="230" alt="입실 QR"/><br/><sub>입실 QR</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/screens/in-use.png" width="230" alt="사용 중"/><br/><sub>사용 중: 잠깐 나갔다 와도 같은 QR</sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/screens/my-reservations.png" width="230" alt="내 예약"/><br/><sub>내 예약</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/screens/entry-qr.png" width="230" alt="입실 QR"/><br/><sub>입실 QR</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/screens/in-use.png" width="230" alt="사용 중"/><br/><sub>사용 중: 잠깐 나갔다 와도 같은 QR</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/screens/my-reservations.png" width="230" alt="내 예약"/><br/><sub>내 예약</sub></td>
   </tr>
 </table>
 
@@ -141,53 +144,59 @@
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/screens/left-item-qr.png" width="230" alt="두고 간 물건"/><br/><sub>두고 간 물건 → 찾으러 갈게요 QR</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/screens/left-item-qr.png" width="230" alt="두고 간 물건"/><br/><sub>두고 간 물건 → 찾으러 갈게요 QR</sub></td>
   </tr>
 </table>
 
-### 5. 관리자는 보기만 (관제 화면)
+### 5. 방 공기를 미리 챙겨요 (climate)
+
+- 방마다 온도·습도·CO2의 **평소 값(7일 기준선)** 을 실측으로 잡고, 추세와 GRU 예측으로 기준에 **닿기 전에** 알아채요
+- 사람이 있는 방이 더워지거나 CO2가 오르면 에어컨·환풍기·공기청정기를 **알아서** 켜고 꺼요. 기기는 파사드 뒤 어댑터(가상·적외선·스마트 플러그)라 브랜드가 늘어도 코드가 그대로예요
+- 오디가 무엇을 찾고(감지) → 예측하고 → 알리고 → 조치하고 → 확인했는지 판단 카드로 남겨요
+
+### 6. 관리자는 보기만 (관제 화면)
 
 방 5개의 재실·CO2·온도·습도·조도를 한 화면에서 보고, 오디가 무엇을 판단하고 처리했는지 기록으로 남겨요. CO2가 환기 기준(1000ppm)에 다가가면 방 사용자에게 먼저 알려요.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/screens/admin-now.png" width="880" alt="관리자 지금"/>
+  <img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/screens/admin-now.png" width="880" alt="관리자 지금"/>
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/screens/admin-stats.png" width="880" alt="관리자 기록"/>
+  <img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/screens/admin-stats.png" width="880" alt="관리자 기록"/>
 </p>
 
 ---
 
 ## 🏗 System Architecture
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/architecture.png" width="100%" alt="시스템 아키텍처" />
-</p>
+> 밖에서 들어오는 문은 **API 게이트웨이 하나**예요. DB에는 **core만** 닿고, 비서·방 공기·장치는 모두 core API를 불러요. (2026-11-24 코드 기준)
 
-<blockquote>
-  밖에서 들어오는 문은 <b>API 게이트웨이 하나</b>예요. DB에는 <b>core만</b> 닿고, 비서·QR 카메라·센서는 모두 core API를 불러요.
-</blockquote>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/architecture-2026-11-24.png" width="880" alt="시스템 아키텍처 (2026-11-24)"/>
+</p>
 
 <details open>
 <summary><b>1. 들어오는 길과 보안</b></summary>
 <ul>
   <li><b>nginx (학교 서버)</b>: 도메인 → 우리 포트, HTTPS. 개발 8413, 시연 8414</li>
-  <li><b>API Gateway (Spring Cloud Gateway)</b>: JWT를 먼저 확인하고 <code>/api/agent/**</code> → agent, <code>/api/**</code> → core, <code>/</code> → web으로 나눠요. 화면과 API가 같은 주소라 CORS가 필요 없어요</li>
-  <li>core는 토큰과 장치 토큰을 한 번 더 확인해요. MCP·Redis·PostgreSQL은 밖으로 포트를 열지 않아요</li>
+  <li><b>edge (nginx)</b>: 서버 포트를 늘 잡고 있어서, 뒤의 gateway·core·web을 새 컨테이너로 바꿔도 끊기지 않아요</li>
+  <li><b>API Gateway (Spring Cloud Gateway)</b>: JWT를 먼저 확인하고 길을 나눠요. 화면과 API가 같은 주소라 CORS가 필요 없어요</li>
+  <li>core는 토큰과 장치 토큰을 한 번 더 확인해요. MCP·Redis·PostgreSQL·climate는 밖으로 포트를 열지 않아요</li>
 </ul>
 </details>
 
 <details>
-<summary><b>2. 서비스</b></summary>
+<summary><b>2. 저장소</b></summary>
 <table>
   <tr><th>저장소</th><th>서비스</th><th>하는 일</th></tr>
   <tr><td><a href="https://github.com/AI-go-do/mspace-web">mspace-web</a></td><td>web</td><td>학생 화면(PWA)과 관리자 관제 화면</td></tr>
   <tr><td><a href="https://github.com/AI-go-do/mspace-gateway">mspace-gateway</a></td><td>gateway</td><td>단일 입구, JWT 확인, 길 나누기</td></tr>
   <tr><td><a href="https://github.com/AI-go-do/mspace-core">mspace-core</a></td><td>core</td><td>예약 규칙, 입실 확인, 노쇼·자동 퇴실, 센서, 정리 확인, 신고·경고·AI 판단. 포트와 어댑터 구조의 모듈러 모놀리스</td></tr>
+  <tr><td><a href="https://github.com/AI-go-do/mspace-climate">mspace-climate</a></td><td>climate</td><td>방 공기 기준선·예측·이상 탐지, 에어컨·환기 자동 제어(파사드·어댑터), 시연용 시뮬레이션</td></tr>
   <tr><td><a href="https://github.com/AI-go-do/mspace-assistant">mspace-assistant</a></td><td>agent · mcp-server</td><td>오디 대화 반복(<code>LlmClient</code> 뒤 Gemini·Ollama), core API를 MCP 도구 12개로 감쌈, 시간표 저장</td></tr>
-  <tr><td><a href="https://github.com/AI-go-do/mspace-device">mspace-device</a></td><td>Jetson · Uno · ESP32</td><td>문 앞 QR 카메라, PIR·조도, 교육장 MQTT CO2·온습도, 방 카메라 정리 확인</td></tr>
-  <tr><td><a href="https://github.com/AI-go-do/infra">infra</a></td><td>compose</td><td>서비스 전체 compose, 배포·되돌리기·관리 Actions</td></tr>
-  <tr><td><a href="https://github.com/AI-go-do/docs">docs</a></td><td>문서</td><td>요구사항, API 명세, 아키텍처, 회의록, 컨벤션</td></tr>
+  <tr><td><a href="https://github.com/AI-go-do/mspace-device">mspace-device</a></td><td>Jetson · Uno</td><td>문 앞 QR 카메라, PIR·조도, 교육장 MQTT CO2·온습도, 방 카메라 정리 확인</td></tr>
+  <tr><td><a href="https://github.com/AI-go-do/infra">infra</a></td><td>compose</td><td>서비스 전체 compose, 무중단 교체·백업·복구, 관리 Actions</td></tr>
+  <tr><td><a href="https://github.com/AI-go-do/docs">docs</a></td><td>문서</td><td>요구사항, API 명세, 스펙(Spec Kit), 아키텍처, 회의록, 컨벤션</td></tr>
 </table>
 </details>
 
@@ -198,6 +207,7 @@
   <tr><td><code>LlmClient</code></td><td>Gemini</td><td>Ollama (Jetson A, 데이터가 학교 밖으로 안 나감)</td></tr>
   <tr><td><code>AccessDevice</code></td><td>문 앞 카메라 QR</td><td>실제 도어락</td></tr>
   <tr><td><code>PresenceDetector</code></td><td>PIR · 조도 · CO2 규칙</td><td>카메라 인원 세기</td></tr>
+  <tr><td><code>Appliance</code> (climate)</td><td>가상 기기 · 적외선 노드 · 스마트 플러그</td><td>실제 에어컨·공기청정기</td></tr>
   <tr><td><code>WarningReviewer</code></td><td>Gemini (키가 없으면 규칙 판단기)</td><td>Jetson 로컬 모델</td></tr>
   <tr><td><code>NotificationChannel</code></td><td>앱 알림함 · 메일</td><td>푸시 · 메신저</td></tr>
 </table>
@@ -209,11 +219,11 @@
 
 ```mermaid
 flowchart LR
-  PR["PR"] --> CI["GitHub Actions<br/>빌드 · 테스트"]
+  PR["PR"] --> CI["GitHub Actions<br/>빌드 · 테스트 · 커버리지 80%"]
   CI --> CR["CodeRabbit 리뷰<br/>+ 팀원 승인"]
   CR --> D["develop 머지"]
   D --> IMG["이미지 빌드<br/>GHCR (amd64 · arm64)"]
-  IMG --> DEV["개발 서버<br/>compose pull · 무중단 교체"]
+  IMG --> DEV["개발 서버<br/>무중단 교체"]
   D --> REL["main 릴리스 PR<br/>SonarQube 게이트"]
   REL --> PROD["시연 서버"]
 ```
@@ -221,54 +231,44 @@ flowchart LR
 | 단계 | 내용 |
 |---|---|
 | **브랜치** | 간소화 Git Flow: `feat/*` → `develop`(매일 합침) → `main`(버전이 끝났을 때만). `main`·`develop` 직접 push 금지 |
-| **PR 검사** | 빌드·테스트 통과 + 마지막 커밋의 CodeRabbit 리뷰 지적이 모두 해결 + 팀원 1명 승인 → Squash merge |
-| **품질 게이트** | `main` 릴리스 PR은 SonarQube(학교 서버)에서 **새 코드 커버리지 80% 이상 · 중복 3% 이하 · 새 버그·취약점 0** 을 통과해야 초록 |
-| **이미지** | 각 저장소 `deploy.yml`이 GHCR에 `develop`·`main`·`sha-xxxxxxx` 태그로 올려요. 외부 액션은 커밋 SHA로 고정 |
-| **배포** | Actions → SSH → 학교 서버 `docker compose pull && up -d` → `/actuator/health` 확인. 이미지·설정이 그대로면 건너뛰어요 |
-| **되돌리기** | `.env`의 이미지 태그를 이전 `sha-xxxxxxx`로 바꾸고 다시 켜요 (infra `rollout.yml`) |
+| **PR 검사** | 빌드·테스트 통과 + CodeRabbit 지적 해결 + 팀원 1명 승인 → Squash merge |
+| **품질 게이트** | 각 레포 빌드가 줄 커버리지 80% 밑이면 실패(JaCoCo·Vitest·kcov). `main` 릴리스 PR은 SonarQube **새 코드 커버리지 80% 이상 · 중복 3% 이하 · 새 버그·취약점 0** |
+| **배포** | Actions → SSH → 학교 서버 `docker compose pull` → `scripts/rollout.sh`: 새 컨테이너를 옆에 띄워 health 확인 → 옛 것을 graceful 종료. 실패하면 옛 것이 계속 서비스 |
+| **되돌리기** | `.env`의 이미지 태그를 이전 `sha-xxxxxxx`로 바꾸고 무중단 교체 (infra `rollout.yml`) |
 | **비밀값** | 저장소에는 `.env.example`만. 값은 GitHub Secrets와 서버 `.env`에만 둬요 |
 
 ---
 
 ## 🗂 ERD
 
-> core의 Flyway 마이그레이션 V1–V29를 PostgreSQL 16에 그대로 적용해 뽑은 표 29개예요. 영역 3개로 나눴어요.
+> core의 Flyway 마이그레이션 **V1–V40**을 읽고 정리한 표 **33개**를 바탕으로 한 ERD 개선안 전체예요(2026-11-24). 전체 그림 3장과 정규화 검증(일부러 둔 중복 5개, 개선안 13개)은 <a href="https://github.com/AI-go-do/docs/blob/spec-kit/as-built/specs/000-as-built/data-model.md">data-model.md</a>에 있어요.
 
-<details open>
-<summary><b>회원 · 방 · 예약</b> (users, rooms, reservation, 친구, 빈방 릴레이, 기간 막기)</summary>
-<p align="center"><img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/erd/booking.png" width="100%" alt="ERD 회원 방 예약"/></p>
-</details>
+<p align="center">
+  <a href="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/erd-crowfoot.png"><img src="https://raw.githubusercontent.com/AI-go-do/.github/main/profile/images/erd-crowfoot.png" width="600" alt="M-space ERD 전체 (Crowfoot, 2026-11-24)"/></a>
+</p>
 
-<details>
-<summary><b>입실 · 센서 · 정리 확인</b> (access_event, sensor_event, room_presence, tidy_check, retrieve_pass)</summary>
-<p align="center"><img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/erd/device.png" width="100%" alt="ERD 입실 센서 정리 확인"/></p>
-</details>
-
-<details>
-<summary><b>신고 · 경고 · 알림</b> (report, user_warning, warning_appeal, notification)</summary>
-<p align="center"><img src="https://raw.githubusercontent.com/AI-go-do/docs/main/org-profile/images/erd/penalty.png" width="100%" alt="ERD 신고 경고 알림"/></p>
-</details>
+<sub>표가 많아 작게는 잘 안 보여요. 그림을 누르면 원본 크기로 열리고, <a href="https://crowfoot.java21.net/workspaces/75/models/705">Crowfoot ERD</a>에서 표·관계를 확대해 볼 수 있어요.</sub>
 
 - 겹침 금지: `no_room_overlap` = `EXCLUDE USING gist (room_id WITH =, tstzrange(start_at, end_at) WITH &&)` (예약·사용 중일 때만)
-- 한 사람 한 건: `one_active_per_owner` 부분 유니크 인덱스, 참여자는 `reservation_participant`의 지연 제약 트리거로 확인
-- 시간은 모두 `timestamptz`, 날짜 계산은 `Asia/Seoul`
+- 한 사람 한 건: 참여자 표의 `one_active_per_member` 부분 유니크 + 같은 시간 두 방 금지 `no_person_overlap`(그래서 참여자 표에 예약 시간을 일부러 복사해 둬요)
+- 시간은 모두 `timestamptz`, 날짜 계산은 `Asia/Seoul`. 비서는 Redis, climate는 파일 하나(7일 기준선)
 
 ---
 
 ## ✅ 테스트
 
-> 2026-11-10 각 저장소 `develop` CI 결과예요.
-
 | 저장소 | 테스트 | 커버리지 | 도구 |
 |---|---:|---|---|
-| mspace-core | 422 | 새 코드 91.7% (SonarQube) | JUnit 5 · Testcontainers(PostgreSQL) · JaCoCo |
-| mspace-assistant | 334 | SonarQube 게이트 통과 | JUnit 5 · WireMock(가짜 core) |
-| mspace-gateway | 27 | 새 코드 100% (SonarQube) | JUnit 5 · Spring Security Test |
-| mspace-device | 331 | 94% (pytest-cov) | pytest |
-| mspace-web | 543 | — | Vitest |
-| **합계** | **1,657** | | |
+| mspace-web | 782 | 줄 89.1% · Sonar 방식 82.0% (2026-11-23) | Vitest · Testing Library(jsdom, 가짜 서버로 화면 흐름) |
+| mspace-gateway | 28 | 줄 97.0% · 분기 100% (2026-11-23) | JUnit 5 · Spring Security Test |
+| mspace-climate | 158 | 줄 85.8% · Sonar 방식 80.6% (2026-11-23) | JUnit 5 · JaCoCo |
+| infra | 28 | 줄 98.3% (2026-11-23) | bats · kcov · shellcheck (가짜 docker) |
+| mspace-core | 422 | 새 코드 91.7% (SonarQube, 11-10) | JUnit 5 · Testcontainers(PostgreSQL) · JaCoCo |
+| mspace-assistant | 334 | SonarQube 게이트 통과 (11-10) | JUnit 5 · WireMock(가짜 core) |
+| mspace-device | 331 | 94% (pytest-cov, 11-10) | pytest |
+| **합계** | **2,083** | | |
 
-- 수용 기준 1개 = 테스트 1개 이상, `@DisplayName`은 한국어, given/when/then
+- 수용 기준 1개 = 테스트 1개 이상. 검증 없는 호출·상수만 보는 테스트는 두지 않아요
 - DB는 H2를 쓰지 않고 Testcontainers로 실제 PostgreSQL에서 돌려요 (EXCLUDE 제약까지 같은 조건)
 - 오디는 같은 질문 세트로 모델·지시문 점수를 따로 재요 (`mspace-assistant/scripts/eval`)
 
